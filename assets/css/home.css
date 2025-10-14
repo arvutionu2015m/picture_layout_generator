@@ -1,0 +1,5 @@
+/* home.css – lehe-spetsiifiline stiil */
+#code{ max-height: 380px; overflow:auto }
+#controls .form-text{color: #9aa0a6}
+.gallery .figure{ transition: transform .2s ease }
+.gallery .figure:hover{ transform: translateY(-2px) }
